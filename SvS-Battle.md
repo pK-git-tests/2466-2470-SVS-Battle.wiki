@@ -4,15 +4,17 @@
 > If you are offline --> use shield and set notification to extend it (or use 24h shield).
 
 
-## SVS RULES 
-* Cross-state attacks will begin at 10 UTC. All attacks must STOP at 11 UTC (1 hour before battle)
-* No city attacks or scouting during Castle battle.
-* 2466 will take West side of castle. 2470 will take East side of castle
-* City attacks may begin 30 minutes AFTER the Castle battle ends.
-* Winner agrees to share presidential positions except on days when Presidential Buffs are active
-* Both states will respect each other in World Chat
-* Any issues will be handled by R5s and parties involve
-<img width="452" height="283" alt="image" src="https://github.com/user-attachments/assets/f8a272c7-0bed-4bd3-a4d2-d7c6f3fa9983" />
+## SvS rules:
+- Cross-state attacks will begin at 10 UTC.
+- All attacks must STOP at 11 UTC (1 hour before battle)
+- No attacks are allowed in the safe zone.
+- No city attacks or scouting during Castle battle.
+- 2466 will take West side of castle. 2380 will take East side of castle --> check the picture bellow this text
+- City attacks may begin 30 minutes AFTER the Castle battle ends.
+- Winner agrees to share presidential positions except on days when Presidential Buffs are active
+- Both states will respect each other in World Chat
+- Any issues will be handled by R5 or Nico
+<img width="474" height="288" alt="image" src="https://github.com/user-attachments/assets/27dfc35c-fd03-4f54-94ea-4571e22f6e8e" />
 
 ## SVS BATTLE
 ### For everyone:
@@ -20,19 +22,19 @@
 **- DO NOT TELEPORT TO FIRST ROW AROUND CASTLE UNLESS YOU ARE A RALLY LEADER!**
 
 ### Introduction
-- ICE was designated as the alliance holding the castle, WLF will function as the alliance for counter attacks if needed
-- Start of the battle - all the biggest players gather in ICE to send a solo attack on the castle so we will gain the first garrison.
-- Garrison lead in the castle will be pK (Princess Elsa)
-- Garrison in the castle **only for players with FC8 and Helios troops**, only if the castle is not full can other players send their soldiers
+- ART was designated as the alliance holding the castle, ICE will function as the alliance for counter attacks
+- Start of the battle - all the biggest players gather in ART to send a solo attack on the castle so we will gain the first garrison.
+- Garrison lead in the castle will be pK (Messi), Fishy (Zlatan) + someone else if they show up
+- Garrison in the castle **only for players with FC8+ and Helios troops**, only if the castle is not full can other players send their lower tier of troops
 - Winning as a state is more important than personal score - no soloing when rallies won't be full!!
 
 
 ## Strategy for rally leaders
-- pK, Fishy, Matt, Trixie, LadyGaladriel, Keks, Nico
+- pK, Fishy, Nico, ... maybe others
 - Don't activate your pets unless you were told to do it and wait with them
 - Your rally ratio will be 48/4/48
 - Your heroes should be Bradley/Jero/Mia
-- After we take first garrison then Fishy and one more player will jump to WLF to start counter rally in case when other state will be able to kick us out
+- After we take first garrison then Fishy and one more player will jump to ICE to start counter rally in case when other state will be able to kick us out
 - Based on the result we will hold garrison with our strongest people or we will do counter rallies
 - Goal is to make their biggest players us pets at the same time as pK
 
