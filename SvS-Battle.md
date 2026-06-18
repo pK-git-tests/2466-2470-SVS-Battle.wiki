@@ -7,7 +7,7 @@
 ## SvS rules:
 - Cross-state attacks will begin at 10 UTC.
 - All attacks must STOP at 11 UTC (1 hour before battle)
-- No attacks are allowed in the safe zone.
+- No attacks are allowed in the safe zone (red zone probably).
 - No city attacks or scouting during Castle battle.
 - 2466 will take West side of castle. 2380 will take East side of castle --> check the picture bellow this text
 - City attacks may begin 30 minutes AFTER the Castle battle ends.
