@@ -26,6 +26,7 @@
 - Start of the battle - all the biggest players gather in ART to send a solo attack on the castle so we will gain the first garrison.
 - Garrison lead in the castle will be pK (Messi), Fishy (Zlatan) + someone else if they show up
 - Garrison in the castle **only for players with FC8+ and Helios troops**, only if the castle is not full can other players send their lower tier of troops
+- We need as many active players in ART and ICE, even small players who are willing to tap help are better than not joining.
 - Winning as a state is more important than personal score - no soloing when rallies won't be full!!
 
 
