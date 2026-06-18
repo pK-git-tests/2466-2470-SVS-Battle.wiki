@@ -42,6 +42,7 @@
 
 ## Strategy for rally joiners
 - **Always read labels and follow instructions by R4, the strategy might change!**
+- **Nobody has their own team assignment, people will join rallies and garrison based on current situation so if you don't have specific assignment you are more then welcome to help.**
 - Preset your squads with these ratios and heroes
   - **ATTACK: RATIO 50/0/50**
     - For pK use NORAH and PHILLY, only 4+ stars (this might be changed to use same heroes as for others)
